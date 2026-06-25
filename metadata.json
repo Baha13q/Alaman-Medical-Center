@@ -1,0 +1,6 @@
+{
+  "name": "نظام إدارة المركز الصحي",
+  "description": "نظام متكامل لتنظيم وتسهيل مهام موظف الاستقبال، الطبيب، وفني المختبر داخل المركز الصحي ومتابعة تدفق المرضى والطباعة.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
